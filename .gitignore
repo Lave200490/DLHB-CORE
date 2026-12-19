@@ -4,3 +4,8 @@ venv/
 dist/
 build/
 .DS_Store
+
+# Base de datos local de SQLite (se crea al arrancar)
+*.db
+__pycache__/
+*.pyc
